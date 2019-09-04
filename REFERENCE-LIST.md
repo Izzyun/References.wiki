@@ -3,6 +3,7 @@
 - [생활코딩 HTTP](https://www.youtube.com/watch?v=t1UtCblLk_0)
 - [HTTP API Design](https://github.com/interagent/http-api-design)
 - [HTTP API Design ver ko](https://github.com/yoondo/http-api-design/tree/master/ko)
+- [최신 브라우저](https://d2.naver.com/helloworld/9274593)
 
 ## JSON
 - [JSON](https://www.json.org/index.html)
